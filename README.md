@@ -7,8 +7,8 @@
 |---|---|---|
 | Iman | [ ] | Project lead and data |
 | Izzah | [ ] | Prediction modelling |
-| Yana | [ ] | Projection |
-| Zheng | [ ] | Dashboard and slides |
+| Zheng | [ ] | Projection |
+| Liyana | [ ] | Dashboard and slides |
 
 ## Aim
 Stakeholder: An outdoor event organiser
