@@ -11,7 +11,7 @@
 | Zheng | [ ] | Dashboard and slides |
 
 ## Aim
-Stakeholder: [who, and what they decide using this, in your own words]
+Stakeholder: An outdoor event organiser
 - Prediction: Will tomorrow have 10 mm of rain or more?
 - Projection: Monthly total rainfall, December 2026 to May 2027
 
